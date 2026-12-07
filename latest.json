@@ -1,10 +1,10 @@
 {
- "version": "1.0.13",
+ "version": "1.0.14",
  "name": "FOwuuud",
- "notes": "修消息加载回调校验（名字 vs wxid 永远不等，导致对话不显示）",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.13/FOwuuud.exe",
- "size": 404619478,
- "sha256": "77eb7438cbf7117f44407b5ec4dfeff7d7c985f3488558822600336143d14f48",
- "built_at": "2026-12-08 01:57:45",
+ "notes": "修渲染时 cc 未定义",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.14/FOwuuud.exe",
+ "size": 404619485,
+ "sha256": "5f9a28a3ca3def6632c77df91ce50e132c785f9063803ff8f3b19197689740f2",
+ "built_at": "2026-12-08 02:00:53",
  "min_win": "10"
 }
