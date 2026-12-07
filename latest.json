@@ -1,10 +1,10 @@
 {
- "version": "1.0.7",
+ "version": "1.0.8",
  "name": "FOwuuud",
- "notes": "左栏会话头改用真实头像（失败回落首字）",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.7/FOwuuud.exe",
- "size": 404617710,
- "sha256": "339de8659e3c4926bcd4e7b8ffd021ed66df7be88ec6f652a528659b3cf62153",
- "built_at": "2026-12-08 01:40:15",
+ "notes": "左栏显示最后一条消息与时间",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.8/FOwuuud.exe",
+ "size": 404618335,
+ "sha256": "981b64ebfec66cea2a953530c773e67d31435b55bccb3622d2bff9d8713c8909",
+ "built_at": "2026-12-08 01:42:29",
  "min_win": "10"
 }
