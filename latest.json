@@ -1,10 +1,10 @@
 {
- "version": "1.0.4",
+ "version": "1.0.5",
  "name": "FOwuuud",
- "notes": "语音点击播放（MCI 播 MP3）+ 点击转文字回填 + 转写缓存落盘",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.4/FOwuuud.exe",
- "size": 404616910,
- "sha256": "1f51a54a4a60b0dd184d637ca1a1ca1a830a59d660408d9313f6eff0d3eedcb2",
- "built_at": "2026-12-08 01:33:17",
+ "notes": "群聊发言人标注 + 语音播放/转写完善",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.5/FOwuuud.exe",
+ "size": 404617394,
+ "sha256": "da50bddef5d8e7bc8f5ad46d77e858be3853e18aadc76d3da9de8280769bd3b0",
+ "built_at": "2026-12-08 01:35:46",
  "min_win": "10"
 }
