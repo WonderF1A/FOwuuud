@@ -1,10 +1,10 @@
 {
- "version": "1.0.24",
+ "version": "1.0.25",
  "name": "FOwuuud",
- "notes": "气泡头像复用 app 取图",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.24/FOwuuud.exe",
- "size": 404620433,
- "sha256": "b90b8ded89ceede9381dacf01467e10bf49e570f52d2d64a4a72d4cb8f8ebf37",
- "built_at": "2026-12-08 02:37:29",
+ "notes": "统一头像入口 _avatar 走真图",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.25/FOwuuud.exe",
+ "size": 404620502,
+ "sha256": "35791de7f216b4718944518d6e761a6b1f7788e57dac630e5217f9dc4f88568c",
+ "built_at": "2026-12-08 02:40:51",
  "min_win": "10"
 }
