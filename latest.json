@@ -1,10 +1,10 @@
 {
- "version": "1.0.12",
+ "version": "1.0.13",
  "name": "FOwuuud",
- "notes": "启动自动选中第一个目标",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.12/FOwuuud.exe",
- "size": 404619479,
- "sha256": "1adfa301ba4c15e72030ec94368609cec2da7c6d0d487502b2b8cde8e9098b1e",
- "built_at": "2026-12-08 01:53:59",
+ "notes": "修消息加载回调校验（名字 vs wxid 永远不等，导致对话不显示）",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.13/FOwuuud.exe",
+ "size": 404619478,
+ "sha256": "77eb7438cbf7117f44407b5ec4dfeff7d7c985f3488558822600336143d14f48",
+ "built_at": "2026-12-08 01:57:45",
  "min_win": "10"
 }
