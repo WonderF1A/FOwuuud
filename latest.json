@@ -1,10 +1,10 @@
 {
- "version": "1.0.21",
+ "version": "1.0.22",
  "name": "FOwuuud",
- "notes": "恢复评分调用",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.21/FOwuuud.exe",
- "size": 404618887,
- "sha256": "462358ad6a956dfaf9aa0eddd9537bbdfcd59c4873166194e3ec7d293ae99472",
- "built_at": "2026-12-08 02:26:06",
+ "notes": "分析字段兼容：initiative/pace 真实生效",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.22/FOwuuud.exe",
+ "size": 404619230,
+ "sha256": "5823aad04f3d2a638620d9fb877ed1b6e4aefc242b7749515868c71a36ac6761",
+ "built_at": "2026-12-08 02:30:11",
  "min_win": "10"
 }
