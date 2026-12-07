@@ -1,10 +1,10 @@
 {
- "version": "1.0.14",
+ "version": "1.0.15",
  "name": "FOwuuud",
- "notes": "修渲染时 cc 未定义",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.14/FOwuuud.exe",
- "size": 404619485,
- "sha256": "5f9a28a3ca3def6632c77df91ce50e132c785f9063803ff8f3b19197689740f2",
- "built_at": "2026-12-08 02:00:53",
+ "notes": "面板标题无条件刷新",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.15/FOwuuud.exe",
+ "size": 404619440,
+ "sha256": "16047c05fd7b68537695a4035e3cee109f3534477f0031a81d4158446c7c2067",
+ "built_at": "2026-12-08 02:08:23",
  "min_win": "10"
 }
