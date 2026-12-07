@@ -1,10 +1,10 @@
 {
- "version": "1.0.10",
+ "version": "1.0.11",
  "name": "FOwuuud",
- "notes": "滚动条改为悬停/滚动时才出现",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.10/FOwuuud.exe",
- "size": 404619488,
- "sha256": "ed01c6ac970bd6bc9de52ab29978e746c8333b688dc9fcb2262ba3f26d8d4d1d",
- "built_at": "2026-12-08 01:47:26",
+ "notes": "群聊不再逐句分析隐藏含义",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.11/FOwuuud.exe",
+ "size": 404619573,
+ "sha256": "cfbb001066a5e284043a4819c6a05ab49875b67ac77afdd53ebb3f082a394b59",
+ "built_at": "2026-12-08 01:49:24",
  "min_win": "10"
 }
