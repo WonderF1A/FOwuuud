@@ -1,10 +1,10 @@
 {
- "version": "1.0.5",
+ "version": "1.0.6",
  "name": "FOwuuud",
- "notes": "群聊发言人标注 + 语音播放/转写完善",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.5/FOwuuud.exe",
- "size": 404617394,
- "sha256": "da50bddef5d8e7bc8f5ad46d77e858be3853e18aadc76d3da9de8280769bd3b0",
- "built_at": "2026-12-08 01:35:46",
+ "notes": "滚动条细化（8px 无边框 + 悬停高亮）",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.6/FOwuuud.exe",
+ "size": 404617466,
+ "sha256": "472d90d29cf755b05e79c1113913787968bc48aa38066ebf59d0dab6d262e1aa",
+ "built_at": "2026-12-08 01:37:45",
  "min_win": "10"
 }
