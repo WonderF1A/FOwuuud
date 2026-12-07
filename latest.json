@@ -1,10 +1,10 @@
 {
- "version": "1.0.0",
+ "version": "1.0.1",
  "name": "FOwuuud",
- "notes": "第一个公开版本：语言镜像、狗头军师、三层记忆、云备份",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.0/FOwuuud.exe",
+ "notes": "通讯录头像预览 · 取消全部数量上限（通讯录/朋友圈/会话/消息）· 通配图三修复",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.1/FOwuuud.exe",
  "size": 404550947,
  "sha256": "f2a7fff97fca4bfa064ff79eb5486d1b46122a04797877d335220bf8c3bbbfce",
- "built_at": "2026-12-07 13:02:46",
+ "built_at": "2026-12-07 13:13:07",
  "min_win": "10"
 }
