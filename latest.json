@@ -1,10 +1,10 @@
 {
- "version": "1.0.19",
+ "version": "1.0.20",
  "name": "FOwuuud",
- "notes": "meta 精简",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.19/FOwuuud.exe",
- "size": 404619354,
- "sha256": "a56ab3c93d2153effd58864b267577d0d4377f148bf45ed97cf8785f8cdd89d1",
- "built_at": "2026-12-08 02:19:30",
+ "notes": "删除重复评分块",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.20/FOwuuud.exe",
+ "size": 404618849,
+ "sha256": "d2b9816abb30e515e728884ce0527f676f5e16535458696dafe719ab3aa92b86",
+ "built_at": "2026-12-08 02:23:02",
  "min_win": "10"
 }
