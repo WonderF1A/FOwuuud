@@ -1,10 +1,10 @@
 {
- "version": "1.0.26",
+ "version": "1.0.27",
  "name": "FOwuuud",
- "notes": "核心模块大面积 pyd 化：封条/机器码/反调试/语料库/分析/记忆/微信通道",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.26/FOwuuud.exe",
- "size": 405466377,
- "sha256": "1017da4557b7c18c33503be1be947abb5f849d2697c4123c6138b7006429341c",
- "built_at": "2026-12-08 03:07:03",
+ "notes": "prompt salt 分片 + pyd 路径清理 + 25 模块 pyd 化",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.27/FOwuuud.exe",
+ "size": 405466375,
+ "sha256": "0e96bec1d71c6a3a3f3eb6a456fc1505f8dae2c6188df10535f94ecee10be5a7",
+ "built_at": "2026-12-08 03:13:38",
  "min_win": "10"
 }
