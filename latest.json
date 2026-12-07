@@ -3,8 +3,8 @@
  "name": "FOwuuud",
  "notes": "通讯录头像预览 · 取消全部数量上限（通讯录/朋友圈/会话/消息）· 通配图三修复",
  "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.1/FOwuuud.exe",
- "size": 404552315,
- "sha256": "0c94f41b8e55c537821508f80089577a78d6394109d5e8391f4a8387de2fe47a",
- "built_at": "2026-12-07 13:27:19",
+ "size": 404553229,
+ "sha256": "71aec94047e75428a6e36b53bc63c0dcb236ba6fa7131910112920f936f71fdd",
+ "built_at": "2026-12-07 13:31:24",
  "min_win": "10"
 }
