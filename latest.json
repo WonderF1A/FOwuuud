@@ -1,10 +1,10 @@
 {
- "version": "1.0.17",
+ "version": "1.0.18",
  "name": "FOwuuud",
- "notes": "面板压成两行紧凑条",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.17/FOwuuud.exe",
- "size": 404619604,
- "sha256": "328662cf65af3258a6110bcc87348e74929c452cd283c2fd177f4d58f45d3f21",
- "built_at": "2026-12-08 02:14:15",
+ "notes": "meta 只保留可靠指标",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.18/FOwuuud.exe",
+ "size": 404619624,
+ "sha256": "04db9879608e9493d24deb291c50ba346af6d159db915b86a19a8a879607749c",
+ "built_at": "2026-12-08 02:17:32",
  "min_win": "10"
 }
