@@ -1,10 +1,10 @@
 {
- "version": "1.0.25",
+ "version": "1.0.26",
  "name": "FOwuuud",
- "notes": "统一头像入口 _avatar 走真图",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.25/FOwuuud.exe",
- "size": 404620502,
- "sha256": "35791de7f216b4718944518d6e761a6b1f7788e57dac630e5217f9dc4f88568c",
- "built_at": "2026-12-08 02:40:51",
+ "notes": "核心模块大面积 pyd 化：封条/机器码/反调试/语料库/分析/记忆/微信通道",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.26/FOwuuud.exe",
+ "size": 405466377,
+ "sha256": "1017da4557b7c18c33503be1be947abb5f849d2697c4123c6138b7006429341c",
+ "built_at": "2026-12-08 03:07:03",
  "min_win": "10"
 }
