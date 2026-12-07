@@ -1,10 +1,10 @@
 {
- "version": "1.0.16",
+ "version": "1.0.17",
  "name": "FOwuuud",
- "notes": "修主动度百分比显示",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.16/FOwuuud.exe",
- "size": 404619647,
- "sha256": "65cf8afadf66fc73fb292a96cb98e8031553ea52d1e2399d3974d26b5101f030",
- "built_at": "2026-12-08 02:11:51",
+ "notes": "面板压成两行紧凑条",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.17/FOwuuud.exe",
+ "size": 404619604,
+ "sha256": "328662cf65af3258a6110bcc87348e74929c452cd283c2fd177f4d58f45d3f21",
+ "built_at": "2026-12-08 02:14:15",
  "min_win": "10"
 }
