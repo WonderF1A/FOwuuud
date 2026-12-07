@@ -1,10 +1,10 @@
 {
- "version": "1.0.9",
+ "version": "1.0.10",
  "name": "FOwuuud",
- "notes": "候选排除最近说过的话，不再复读自己",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.9/FOwuuud.exe",
- "size": 404618809,
- "sha256": "ad1f4a94dc992406ca6349f6644cb88571d84f9bfd1ca60dbce4fa8dce3f04a9",
- "built_at": "2026-12-08 01:44:53",
+ "notes": "滚动条改为悬停/滚动时才出现",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.10/FOwuuud.exe",
+ "size": 404619488,
+ "sha256": "ed01c6ac970bd6bc9de52ab29978e746c8333b688dc9fcb2262ba3f26d8d4d1d",
+ "built_at": "2026-12-08 01:47:26",
  "min_win": "10"
 }
