@@ -1,10 +1,10 @@
 {
- "version": "1.0.2",
+ "version": "1.0.3",
  "name": "FOwuuud",
- "notes": "单窗口 · 骨架屏预填充 · 圆角气泡画布渲染 · 时间分组 · 连续消息合并 · 隐藏含义原地更新 · 平滑滚动 · 新消息淡入",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.2/FOwuuud.exe",
- "size": 404602054,
- "sha256": "3bff0f74ae01f882b11fd18d9712e02300f873a6386e77a23fada3b91d9246e9",
- "built_at": "2026-12-08 01:15:35",
+ "notes": "多类型消息渲染（图片/表情/语音/引用/文件/链接/红包/转账/位置/通话）+ 语音点击播放与转写 + 圆角画布",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.3/FOwuuud.exe",
+ "size": 404633597,
+ "sha256": "9f8c6457f5be7ae25ec0c99657f23c3e184bab60777d08e551608f5acf0a30d0",
+ "built_at": "2026-12-08 01:30:00",
  "min_win": "10"
 }
