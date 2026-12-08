@@ -1,10 +1,10 @@
 {
- "version": "1.0.49",
+ "version": "1.0.50",
  "name": "FOwuuud",
- "notes": "自检页改用 Text 渲染",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.49/FOwuuud.exe",
+ "notes": "自检页建完即写占位",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.50/FOwuuud.exe",
  "size": 405576578,
- "sha256": "95cda45ef9f585ea6d207720fb4dc1aa663c8403a848542a6ed7623f3a57c7af",
- "built_at": "2026-12-08 22:00:32",
+ "sha256": "1371f8045e22d055935f3419ca3fd2a675867cce28e19e452117d0f8116bbf05",
+ "built_at": "2026-12-08 22:04:31",
  "min_win": "10"
 }
