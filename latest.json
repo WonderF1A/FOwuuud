@@ -1,10 +1,10 @@
 {
- "version": "1.0.55",
+ "version": "1.0.56",
  "name": "FOwuuud",
- "notes": "自检页显示错误原因",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.55/FOwuuud.exe",
- "size": 405577175,
- "sha256": "7b8a4e52edb163c033965856d4acf717fb8dd112cafa71a2bc13bf4cc001c474",
- "built_at": "2026-12-08 22:21:47",
+ "notes": "自检联网改TCP握手（4秒出结果）",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.56/FOwuuud.exe",
+ "size": 405576927,
+ "sha256": "04592f952cf31859ce19577664ea67e1a02cb5f156b2bd0e6f0ce67fa7fc9141",
+ "built_at": "2026-12-08 22:27:02",
  "min_win": "10"
 }
