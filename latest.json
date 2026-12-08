@@ -1,10 +1,10 @@
 {
- "version": "1.0.50",
+ "version": "1.0.51",
  "name": "FOwuuud",
- "notes": "自检页建完即写占位",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.50/FOwuuud.exe",
- "size": 405576578,
- "sha256": "1371f8045e22d055935f3419ca3fd2a675867cce28e19e452117d0f8116bbf05",
- "built_at": "2026-12-08 22:04:31",
+ "notes": "自检页换行修复（统一LF）",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.51/FOwuuud.exe",
+ "size": 405576676,
+ "sha256": "fad1f7e922ed6f56b8e9a7a5d6d1374fe25df587d11bdc541e00e31af31abf9f",
+ "built_at": "2026-12-08 22:07:44",
  "min_win": "10"
 }
