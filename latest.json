@@ -1,10 +1,10 @@
 {
- "version": "1.0.42",
+ "version": "1.0.43",
  "name": "FOwuuud",
- "notes": "自检不被版本角标覆盖",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.42/FOwuuud.exe",
- "size": 405568698,
- "sha256": "20104d87b3c39e3e06452924f5ccee045a14c9e6945c8e97234772d4c7f07f20",
- "built_at": "2026-12-08 21:18:44",
+ "notes": "自检模块显式打包",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.43/FOwuuud.exe",
+ "size": 405568730,
+ "sha256": "972b9ffa901f3d2688a5788a24a770a7b9641a7d6c1cec2eaa9fe2980a13cbf8",
+ "built_at": "2026-12-08 21:22:16",
  "min_win": "10"
 }
