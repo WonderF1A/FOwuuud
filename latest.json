@@ -1,10 +1,10 @@
 {
- "version": "1.0.56",
+ "version": "1.0.57",
  "name": "FOwuuud",
- "notes": "自检联网改TCP握手（4秒出结果）",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.56/FOwuuud.exe",
- "size": 405576927,
- "sha256": "04592f952cf31859ce19577664ea67e1a02cb5f156b2bd0e6f0ce67fa7fc9141",
- "built_at": "2026-12-08 22:27:02",
+ "notes": "本体快检，自检页秒出",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.57/FOwuuud.exe",
+ "size": 405577187,
+ "sha256": "c1b1cf80e855504e2b4b7d93dc9ed1b6d5df9709c39fcd6c1f5861b69d611588",
+ "built_at": "2026-12-08 22:31:01",
  "min_win": "10"
 }
