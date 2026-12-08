@@ -1,10 +1,10 @@
 {
- "version": "1.0.64",
+ "version": "1.0.65",
  "name": "FOwuuud",
- "notes": "修复候选生成：fo_mirror 用最新源码",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.64/FOwuuud.exe",
- "size": 405509607,
- "sha256": "60937e5239a61d51a24fb962290156faaffb50667f780dccbbfc68f5d62566e6",
- "built_at": "2026-12-08 23:57:46",
+ "notes": "fo_mirror 改为随 .py 打包（不再走 pyd）",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.65/FOwuuud.exe",
+ "size": 405520033,
+ "sha256": "ff09628c3605fac5dd9e79ea12f46e91886f6b041093587fe4184c8be3f11b10",
+ "built_at": "2026-12-09 00:14:19",
  "min_win": "10"
 }
