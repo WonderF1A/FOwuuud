@@ -1,10 +1,10 @@
 {
- "version": "1.0.53",
+ "version": "1.0.54",
  "name": "FOwuuud",
- "notes": "自检页同步出结果",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.53/FOwuuud.exe",
- "size": 405577164,
- "sha256": "b00c4556991de9e3de2c66fc012c1438b8edc61b0eed809084e709d2bf9b5656",
- "built_at": "2026-12-08 22:14:55",
+ "notes": "自检页改单Label",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.54/FOwuuud.exe",
+ "size": 405576942,
+ "sha256": "2515a902f5d2bf7d7be79927496e1ebe1abd82cb22386ec1dbd25f3c5c6ad0a0",
+ "built_at": "2026-12-08 22:18:22",
  "min_win": "10"
 }
