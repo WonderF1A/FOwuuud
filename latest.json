@@ -1,10 +1,10 @@
 {
- "version": "1.0.37",
+ "version": "1.0.38",
  "name": "FOwuuud",
- "notes": "单窗口+本地加密存储",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.37/FOwuuud.exe",
- "size": 405552033,
- "sha256": "9ee73396ae84583f9e12d3289a0e0af64165a86354d579f251a881a1ff63b621",
- "built_at": "2026-12-08 20:29:40",
+ "notes": "向导静默全量扫描 + 加载骨架扫光 + 协议精简",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.38/FOwuuud.exe",
+ "size": 405560692,
+ "sha256": "74a712b9e890e59020e0a6375d580a6f3efd478736150b5c0960e3f65c3ee492",
+ "built_at": "2026-12-08 20:46:31",
  "min_win": "10"
 }
