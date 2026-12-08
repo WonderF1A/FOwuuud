@@ -1,10 +1,10 @@
 {
- "version": "1.0.62",
+ "version": "1.0.63",
  "name": "FOwuuud",
- "notes": "自检支持命令行 --selfcheck",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.62/FOwuuud.exe",
- "size": 405579085,
- "sha256": "88f342aea6504516008f199b50b4bf9cd2253d53293acd1c9288308aa38c97f8",
- "built_at": "2026-12-08 22:53:28",
+ "notes": "修复自检页两个 AttributeError",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.63/FOwuuud.exe",
+ "size": 405579681,
+ "sha256": "4c0bd8bde3a1ccc2a6fdcaf6be0de4c790c217b83489659f09a4fe1da1733bf7",
+ "built_at": "2026-12-08 23:52:44",
  "min_win": "10"
 }
