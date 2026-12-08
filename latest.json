@@ -1,10 +1,10 @@
 {
- "version": "1.0.58",
+ "version": "1.0.59",
  "name": "FOwuuud",
- "notes": "自检改异步（机器码查询不再卡界面）",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.58/FOwuuud.exe",
- "size": 405577187,
- "sha256": "603a91ef4199c0b9061bbc576fcfa71102365dfa80e2eeab8d314caa655a8fc1",
- "built_at": "2026-12-08 22:38:18",
+ "notes": "自检全异步",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.59/FOwuuud.exe",
+ "size": 405577210,
+ "sha256": "373391d4188811e2f5d4cb185bbbac2fbcef0a3c54579811ad1d736a9f16298b",
+ "built_at": "2026-12-08 22:40:40",
  "min_win": "10"
 }
