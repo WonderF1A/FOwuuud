@@ -1,10 +1,10 @@
 {
- "version": "1.0.30",
+ "version": "1.0.31",
  "name": "FOwuuud",
- "notes": "链接卡片折行+贴底+render推导",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.30/FOwuuud.exe",
- "size": 405514688,
- "sha256": "611b3892a940b851cfe92465001c1502e6d899f251351b5fb12c52e18fe752f9",
- "built_at": "2026-12-08 18:46:21",
+ "notes": "启发式聊天：兴趣库+话题冷却+找话题按钮",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.31/FOwuuud.exe",
+ "size": 405525953,
+ "sha256": "be646a173df38abdf944e3a4c8336f50f227812649c558a750d31ab1659fcb38",
+ "built_at": "2026-12-08 18:51:24",
  "min_win": "10"
 }
