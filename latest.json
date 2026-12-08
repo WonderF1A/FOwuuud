@@ -1,10 +1,10 @@
 {
- "version": "1.0.34",
+ "version": "1.0.35",
  "name": "FOwuuud",
- "notes": "首次使用向导：环境/API/微信/目标一键配",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.34/FOwuuud.exe",
- "size": 405544783,
- "sha256": "f2f034cdc97a25a59783428994b4df6fd77ee5909e000b7efc4d2822cebe1035",
- "built_at": "2026-12-08 20:10:39",
+ "notes": "向导跨线程刷新修复",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.35/FOwuuud.exe",
+ "size": 405545192,
+ "sha256": "ace9cf3b8e07ed66e62847681174cc2f46b40999ebdc566ca1f007019d5e7f58",
+ "built_at": "2026-12-08 20:16:40",
  "min_win": "10"
 }
