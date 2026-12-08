@@ -1,10 +1,10 @@
 {
- "version": "1.0.40",
+ "version": "1.0.41",
  "name": "FOwuuud",
- "notes": "年度回调线程安全 + 卡顿修复",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.40/FOwuuud.exe",
- "size": 405560763,
- "sha256": "59a72611a9d636621fc61aea2e0cf8d330cff7595a7c21b248f2f77946e89d2c",
- "built_at": "2026-12-08 21:05:52",
+ "notes": "启动自检：微信版本/hook/授权/联网",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.41/FOwuuud.exe",
+ "size": 405568642,
+ "sha256": "5b4c5e3b2730415ea2b53c493ba82dae4b5e3c7cdc5d4f3e5f62aef6d6ea3f54",
+ "built_at": "2026-12-08 21:13:37",
  "min_win": "10"
 }
