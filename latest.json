@@ -1,10 +1,10 @@
 {
- "version": "1.0.29",
+ "version": "1.0.30",
  "name": "FOwuuud",
- "notes": "三层记忆+延迟队列+pyd CRC校验+链接卡片重做",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.29/FOwuuud.exe",
- "size": 405513813,
- "sha256": "2a903f258e21db31086fbcd0005149c3845737b4c76694b9ccc76c42852bf1c7",
- "built_at": "2026-12-08 18:41:43",
+ "notes": "链接卡片折行+贴底+render推导",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.30/FOwuuud.exe",
+ "size": 405514688,
+ "sha256": "611b3892a940b851cfe92465001c1502e6d899f251351b5fb12c52e18fe752f9",
+ "built_at": "2026-12-08 18:46:21",
  "min_win": "10"
 }
