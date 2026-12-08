@@ -1,10 +1,10 @@
 {
- "version": "1.0.39",
+ "version": "1.0.40",
  "name": "FOwuuud",
- "notes": "切会话只取近120条 + 加载骨架",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.39/FOwuuud.exe",
+ "notes": "年度回调线程安全 + 卡顿修复",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.40/FOwuuud.exe",
  "size": 405560763,
- "sha256": "9a78e81a78aee1c67f0a241bbe90335a16b907aa557341df500b83bbc04742c2",
- "built_at": "2026-12-08 21:01:38",
+ "sha256": "59a72611a9d636621fc61aea2e0cf8d330cff7595a7c21b248f2f77946e89d2c",
+ "built_at": "2026-12-08 21:05:52",
  "min_win": "10"
 }
