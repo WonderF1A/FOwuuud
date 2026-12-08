@@ -1,10 +1,10 @@
 {
- "version": "1.0.33",
+ "version": "1.0.34",
  "name": "FOwuuud",
- "notes": "每句话隐藏含义+信息量评分",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.33/FOwuuud.exe",
- "size": 405527727,
- "sha256": "3843b8dfc2e93ad7d3b9e6b22b6cedee6e8e5c530ceb0d4e686a3ee150869804",
- "built_at": "2026-12-08 19:06:35",
+ "notes": "首次使用向导：环境/API/微信/目标一键配",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.34/FOwuuud.exe",
+ "size": 405544783,
+ "sha256": "f2f034cdc97a25a59783428994b4df6fd77ee5909e000b7efc4d2822cebe1035",
+ "built_at": "2026-12-08 20:10:39",
  "min_win": "10"
 }
