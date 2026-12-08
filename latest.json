@@ -1,10 +1,10 @@
 {
- "version": "1.0.32",
+ "version": "1.0.33",
  "name": "FOwuuud",
- "notes": "修滚动方向+窗口变宽后重排",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.32/FOwuuud.exe",
- "size": 405526184,
- "sha256": "3236993e9da9acd3880b70f3a74dd800c7956a66252f54b6b68d62cee02c5490",
- "built_at": "2026-12-08 19:00:41",
+ "notes": "每句话隐藏含义+信息量评分",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.33/FOwuuud.exe",
+ "size": 405527727,
+ "sha256": "3843b8dfc2e93ad7d3b9e6b22b6cedee6e8e5c530ceb0d4e686a3ee150869804",
+ "built_at": "2026-12-08 19:06:35",
  "min_win": "10"
 }
