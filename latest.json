@@ -1,10 +1,10 @@
 {
- "version": "1.0.43",
+ "version": "1.0.44",
  "name": "FOwuuud",
- "notes": "自检模块显式打包",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.43/FOwuuud.exe",
- "size": 405568730,
- "sha256": "972b9ffa901f3d2688a5788a24a770a7b9641a7d6c1cec2eaa9fe2980a13cbf8",
- "built_at": "2026-12-08 21:22:16",
+ "notes": "自检改用队列回传（修跨线程Tk崩溃）",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.44/FOwuuud.exe",
+ "size": 405569640,
+ "sha256": "ce333ced41a8becfbe690ea94a411d251bf7953ec8add803653d2b0dc26a0d65",
+ "built_at": "2026-12-08 21:33:25",
  "min_win": "10"
 }
