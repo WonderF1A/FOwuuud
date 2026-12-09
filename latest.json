@@ -1,10 +1,10 @@
 {
- "version": "1.0.71",
+ "version": "1.0.72",
  "name": "FOwuuud",
- "notes": "关系分析追问 + 液态玻璃球页面",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.71/FOwuuud.exe",
- "size": 405546996,
- "sha256": "1befca22c4aa3718287e37b4fafa7519b11f248e20f4c1a3126b70cbdd21c8b7",
- "built_at": "2026-12-09 19:34:41",
+ "notes": "液态玻璃球页：玻璃输入框/按钮 + 模型 + 推理等级滑块",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.72/FOwuuud.exe",
+ "size": 405556218,
+ "sha256": "b46eda995c29e7b9d28ef20969c4fac2796ea9d7e26878719848c9e7efbdabb3",
+ "built_at": "2026-12-09 19:47:16",
  "min_win": "10"
 }
