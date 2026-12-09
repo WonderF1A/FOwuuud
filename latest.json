@@ -1,10 +1,10 @@
 {
- "version": "1.0.88",
+ "version": "1.0.89",
  "name": "FOwuuud",
- "notes": "Web 界面可用：修 onefile 资源路径",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.88/FOwuuud.exe",
- "size": 414370014,
- "sha256": "b045a0c00492e6ac889169db3b2bb57b36b8391afbeb47267d2d181b2235bc5f",
- "built_at": "2026-12-10 02:20:42",
+ "notes": "三层记忆+人味延迟+剪贴板",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.89/FOwuuud.exe",
+ "size": 414371688,
+ "sha256": "3edeb0c29d86cc9805d70660f61952ae686e76aa3335c71d705ed0cd5a10c3f2",
+ "built_at": "2026-12-10 02:33:18",
  "min_win": "10"
 }
