@@ -1,10 +1,10 @@
 {
- "version": "1.0.65",
+ "version": "1.0.66",
  "name": "FOwuuud",
- "notes": "fo_mirror 改为随 .py 打包（不再走 pyd）",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.65/FOwuuud.exe",
- "size": 405520033,
- "sha256": "ff09628c3605fac5dd9e79ea12f46e91886f6b041093587fe4184c8be3f11b10",
- "built_at": "2026-12-09 00:14:19",
+ "notes": "关系分析：四种口吻 x 三档强度",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.66/FOwuuud.exe",
+ "size": 405534329,
+ "sha256": "f8150e4668882a66d1a75c1d267ea849b3f019d8679f818e0531c78c6da9de0d",
+ "built_at": "2026-12-09 18:40:05",
  "min_win": "10"
 }
