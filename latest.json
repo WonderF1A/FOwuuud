@@ -1,10 +1,10 @@
 {
- "version": "1.0.85",
+ "version": "1.0.86",
  "name": "FOwuuud",
- "notes": "红线补全：年龄判定",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.85/FOwuuud.exe",
- "size": 405719968,
- "sha256": "28ba660e7c5fd11a70a5ac6468ac5537ffbd174a62969a72bf9d0e9549880436",
- "built_at": "2026-12-10 01:55:37",
+ "notes": "红线：年龄单条判定",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.86/FOwuuud.exe",
+ "size": 405719906,
+ "sha256": "5a1e3c2f93fec7169b7cd0cf47e6cf6c8d49fd6076f4c54b23b82b45a99a29ee",
+ "built_at": "2026-12-10 01:58:01",
  "min_win": "10"
 }
