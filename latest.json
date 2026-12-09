@@ -1,10 +1,10 @@
 {
- "version": "1.0.70",
+ "version": "1.0.71",
  "name": "FOwuuud",
- "notes": "价目表v2：机器人19.9+模型费",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.70/FOwuuud.exe",
- "size": 405537547,
- "sha256": "78362cc51a7f670e037c12c33d5288d86ae2731562a8d2b3ea9a0db4ac29d152",
- "built_at": "2026-12-09 19:29:11",
+ "notes": "关系分析追问 + 液态玻璃球页面",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.71/FOwuuud.exe",
+ "size": 405546996,
+ "sha256": "1befca22c4aa3718287e37b4fafa7519b11f248e20f4c1a3126b70cbdd21c8b7",
+ "built_at": "2026-12-09 19:34:41",
  "min_win": "10"
 }
