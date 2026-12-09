@@ -1,10 +1,10 @@
 {
- "version": "1.0.66",
+ "version": "1.0.67",
  "name": "FOwuuud",
- "notes": "关系分析：四种口吻 x 三档强度",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.66/FOwuuud.exe",
- "size": 405534329,
- "sha256": "f8150e4668882a66d1a75c1d267ea849b3f019d8679f818e0531c78c6da9de0d",
- "built_at": "2026-12-09 18:40:05",
+ "notes": "问询移到主界面；13 个模型型号",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.67/FOwuuud.exe",
+ "size": 405536793,
+ "sha256": "a2ff79ed6c45d098d6cce79beb7559998f11529344b0aeef9b627f2eeb9f97d2",
+ "built_at": "2026-12-09 18:53:42",
  "min_win": "10"
 }
