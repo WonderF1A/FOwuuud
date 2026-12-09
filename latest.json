@@ -1,10 +1,10 @@
 {
- "version": "1.0.84",
+ "version": "1.0.85",
  "name": "FOwuuud",
- "notes": "口径全量：成人向直答 + 法律红线",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.84/FOwuuud.exe",
- "size": 405719913,
- "sha256": "82b58c59ea8cd7de992af2531ad6400f3465f575261abfd29d3695abfd008e22",
- "built_at": "2026-12-10 01:53:30",
+ "notes": "红线补全：年龄判定",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.85/FOwuuud.exe",
+ "size": 405719968,
+ "sha256": "28ba660e7c5fd11a70a5ac6468ac5537ffbd174a62969a72bf9d0e9549880436",
+ "built_at": "2026-12-10 01:55:37",
  "min_win": "10"
 }
