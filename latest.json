@@ -1,10 +1,10 @@
 {
- "version": "1.0.72",
+ "version": "1.0.73",
  "name": "FOwuuud",
- "notes": "液态玻璃球页：玻璃输入框/按钮 + 模型 + 推理等级滑块",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.72/FOwuuud.exe",
- "size": 405556218,
- "sha256": "b46eda995c29e7b9d28ef20969c4fac2796ea9d7e26878719848c9e7efbdabb3",
- "built_at": "2026-12-09 19:47:16",
+ "notes": "液态玻璃球改成黑曜石+虹彩光带",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.73/FOwuuud.exe",
+ "size": 405557211,
+ "sha256": "004886d12bbcc3eef8b2e5f56ec4f0154ebf487cf12b301162db95ad2cbf49a8",
+ "built_at": "2026-12-09 19:52:34",
  "min_win": "10"
 }
