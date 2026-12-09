@@ -1,10 +1,10 @@
 {
- "version": "1.0.74",
+ "version": "1.0.80",
  "name": "FOwuuud",
- "notes": "球体比例对齐参考图",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.74/FOwuuud.exe",
- "size": 405557208,
- "sha256": "85a6e3e3b7371c667de4950b967d673e6c1f32960498ec5466f4623cc7f81c2b",
- "built_at": "2026-12-09 20:08:54",
+ "notes": "内容能力补齐：审计模式接入（其余五项原已存在）",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.80/FOwuuud.exe",
+ "size": 405691249,
+ "sha256": "657d4f0fb2a6954b94dc38c61a4828a969c65f52b04b8d26b7d2a8d7ee6325f4",
+ "built_at": "2026-12-10 00:45:55",
  "min_win": "10"
 }
