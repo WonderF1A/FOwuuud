@@ -1,10 +1,10 @@
 {
- "version": "1.0.81",
+ "version": "1.0.82",
  "name": "FOwuuud",
- "notes": "清空历史版本；/api 收紧；pyd 24 个全量",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.81/FOwuuud.exe",
- "size": 405691249,
- "sha256": "36eca9432c3d2a1f36d7c5093c372744c5f796380ad2f53169b1bab708800cb6",
- "built_at": "2026-12-10 01:35:25",
+ "notes": "内核：多轮自调用 / 8 个 skill / 定时任务",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.82/FOwuuud.exe",
+ "size": 405716223,
+ "sha256": "da95f7e058fe7ba0718bdffebd89fb4ec4b3f11ee89d8549cb577d8421702cf7",
+ "built_at": "2026-12-10 01:43:15",
  "min_win": "10"
 }
