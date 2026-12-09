@@ -1,10 +1,10 @@
 {
- "version": "1.0.80",
+ "version": "1.0.81",
  "name": "FOwuuud",
- "notes": "内容能力补齐：审计模式接入（其余五项原已存在）",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.80/FOwuuud.exe",
+ "notes": "清空历史版本；/api 收紧；pyd 24 个全量",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.81/FOwuuud.exe",
  "size": 405691249,
- "sha256": "657d4f0fb2a6954b94dc38c61a4828a969c65f52b04b8d26b7d2a8d7ee6325f4",
- "built_at": "2026-12-10 00:45:55",
+ "sha256": "36eca9432c3d2a1f36d7c5093c372744c5f796380ad2f53169b1bab708800cb6",
+ "built_at": "2026-12-10 01:35:25",
  "min_win": "10"
 }
