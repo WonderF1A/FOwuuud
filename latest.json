@@ -1,10 +1,10 @@
 {
- "version": "1.0.82",
+ "version": "1.0.83",
  "name": "FOwuuud",
- "notes": "内核：多轮自调用 / 8 个 skill / 定时任务",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.82/FOwuuud.exe",
- "size": 405716223,
- "sha256": "da95f7e058fe7ba0718bdffebd89fb4ec4b3f11ee89d8549cb577d8421702cf7",
- "built_at": "2026-12-10 01:43:15",
+ "notes": "注入口径：去套话，直接给东西",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.83/FOwuuud.exe",
+ "size": 405718348,
+ "sha256": "8c2a632ba02a83614dea6ec15cbe9722f1f38ac494f5f2bdd8cf1343c229b574",
+ "built_at": "2026-12-10 01:48:39",
  "min_win": "10"
 }
