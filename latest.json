@@ -1,10 +1,10 @@
 {
- "version": "1.0.69",
+ "version": "1.0.70",
  "name": "FOwuuud",
- "notes": "消息去重+头像异步+价目表",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.69/FOwuuud.exe",
+ "notes": "价目表v2：机器人19.9+模型费",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.70/FOwuuud.exe",
  "size": 405537547,
- "sha256": "a45d692457f2427bca9ac78a04bce6f17dfb77708068c035222bd5028d888904",
- "built_at": "2026-12-09 19:22:58",
+ "sha256": "78362cc51a7f670e037c12c33d5288d86ae2731562a8d2b3ea9a0db4ac29d152",
+ "built_at": "2026-12-09 19:29:11",
  "min_win": "10"
 }
