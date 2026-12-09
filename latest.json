@@ -1,10 +1,10 @@
 {
- "version": "1.0.67",
+ "version": "1.0.68",
  "name": "FOwuuud",
- "notes": "问询移到主界面；13 个模型型号",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.67/FOwuuud.exe",
- "size": 405536793,
- "sha256": "a2ff79ed6c45d098d6cce79beb7559998f11529344b0aeef9b627f2eeb9f97d2",
- "built_at": "2026-12-09 18:53:42",
+ "notes": "修添加目标卡死；大按钮改为关系分析入口",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.68/FOwuuud.exe",
+ "size": 405536930,
+ "sha256": "c52ff27cd580b530afa80a1fe791d5ef8bbf45257466f327a5a320a723c1149d",
+ "built_at": "2026-12-09 19:10:11",
  "min_win": "10"
 }
