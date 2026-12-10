@@ -1,10 +1,10 @@
 {
- "version": "1.0.94",
+ "version": "1.0.95",
  "name": "FOwuuud",
- "notes": "修白屏（型号解包+msgs_all）+ 关系分析与玻璃球合页",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.94/FOwuuud.exe",
- "size": 414380466,
- "sha256": "84dd987200d814c5ba3586b8fc83c1ff8422414d5de2d5dd737644e604908ea6",
- "built_at": "2026-12-10 13:51:29",
+ "notes": "修 limit 不生效（只给30条）+ 左栏预览改异步缓存",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.95/FOwuuud.exe",
+ "size": 414381091,
+ "sha256": "7d657a8311c7dd3d32d2471607f2623198eb91241df66c5ba97c015df610ea23",
+ "built_at": "2026-12-10 13:56:13",
  "min_win": "10"
 }
