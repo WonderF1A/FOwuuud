@@ -1,10 +1,10 @@
 {
- "version": "1.0.91",
+ "version": "1.0.92",
  "name": "FOwuuud",
- "notes": "档位区分度：温度与 token 预算按档放大",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.91/FOwuuud.exe",
- "size": 414373958,
- "sha256": "0bb09bec9c50c587e31dc0805b08d2e5482546f55bd46b831a43521bd0ccd62a",
- "built_at": "2026-12-10 10:06:59",
+ "notes": "档位索引越界修复",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.92/FOwuuud.exe",
+ "size": 414373957,
+ "sha256": "2d6a5d488e9767f1ae28f231b1f076052947204ad41f774dc0cb8a5b6d10a8ad",
+ "built_at": "2026-12-10 10:10:42",
  "min_win": "10"
 }
