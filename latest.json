@@ -1,10 +1,10 @@
 {
- "version": "1.0.90",
+ "version": "1.0.91",
  "name": "FOwuuud",
- "notes": "型号与思考档位对齐原厂标准（DS 模拟）",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.90/FOwuuud.exe",
+ "notes": "档位区分度：温度与 token 预算按档放大",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.91/FOwuuud.exe",
  "size": 414373958,
  "sha256": "0bb09bec9c50c587e31dc0805b08d2e5482546f55bd46b831a43521bd0ccd62a",
- "built_at": "2026-12-10 10:05:25",
+ "built_at": "2026-12-10 10:06:59",
  "min_win": "10"
 }
