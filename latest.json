@@ -1,10 +1,10 @@
 {
- "version": "1.0.93",
+ "version": "1.0.94",
  "name": "FOwuuud",
- "notes": "三态风格+九类场景：好友可碎、非好友工整、群聊接梗",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.93/FOwuuud.exe",
- "size": 414379962,
- "sha256": "b1ad9e9aea8ab6e7950a54cff2f09ad7e5cdbaded59b327352e58a9a4b5c89b2",
- "built_at": "2026-12-10 10:17:49",
+ "notes": "修白屏（型号解包+msgs_all）+ 关系分析与玻璃球合页",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.94/FOwuuud.exe",
+ "size": 414380466,
+ "sha256": "84dd987200d814c5ba3586b8fc83c1ff8422414d5de2d5dd737644e604908ea6",
+ "built_at": "2026-12-10 13:51:29",
  "min_win": "10"
 }
