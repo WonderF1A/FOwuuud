@@ -1,10 +1,10 @@
 {
- "version": "1.0.92",
+ "version": "1.0.93",
  "name": "FOwuuud",
- "notes": "档位索引越界修复",
- "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.92/FOwuuud.exe",
- "size": 414373957,
- "sha256": "2d6a5d488e9767f1ae28f231b1f076052947204ad41f774dc0cb8a5b6d10a8ad",
- "built_at": "2026-12-10 10:10:42",
+ "notes": "三态风格+九类场景：好友可碎、非好友工整、群聊接梗",
+ "url": "https://github.com/WonderF1A/FOwuuud/releases/download/v1.0.93/FOwuuud.exe",
+ "size": 414379962,
+ "sha256": "b1ad9e9aea8ab6e7950a54cff2f09ad7e5cdbaded59b327352e58a9a4b5c89b2",
+ "built_at": "2026-12-10 10:17:49",
  "min_win": "10"
 }
